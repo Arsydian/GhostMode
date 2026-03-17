@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1",
+    "name": "Acxiom",
+    "requiredMethod": "Email",
+    "emailDomain": "optout@acxiom.com",
+    "instructions": "Send an email requesting deletion under CCPA/GDPR."
+  },
+  {
+    "id": "2",
+    "name": "Whitepages",
+    "requiredMethod": "Email",
+    "emailDomain": "privacy@whitepages.com",
+    "instructions": "Send deletion request email."
+  },
+  {
+    "id": "3",
+    "name": "Spokeo",
+    "requiredMethod": "Email",
+    "emailDomain": "privacy@spokeo.com",
+    "instructions": "Email opt-out required."
+  },
+  {
+    "id": "4",
+    "name": "Experian",
+    "requiredMethod": "Form",
+    "formUrl": "https://www.experian.com/privacy/opt-out",
+    "instructions": "Requires complex form submission."
+  },
+  {
+    "id": "5",
+    "name": "Intelius",
+    "requiredMethod": "Form",
+    "formUrl": "https://www.intelius.com/privacy/opt-out",
+    "instructions": "Form submission with CAPTCHA."
+  }
+]
